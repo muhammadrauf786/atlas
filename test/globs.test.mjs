@@ -39,3 +39,14 @@ test("**/ matches whole folders only, not the tail of a file name", () => {
   assert.equal(o["src/myfoo.ts"], "rest");
   assert.equal(o["src/a/myfoo.ts"], "rest");
 });
+
+test("a trailing **/ reads as **: src/**/ owns everything under src/", () => {
+  const o = owners({
+    "src/a.ts": "export const a = 1;",
+    "src/x/b.ts": "export const b = 1;",
+    "lib/c.ts": "export const c = 1;",
+  }, [{ id: "src", name: "Src", paths: ["src/**/"] }, { id: "rest", name: "Rest", paths: ["**"] }]);
+  assert.equal(o["src/a.ts"], "src");
+  assert.equal(o["src/x/b.ts"], "src");
+  assert.equal(o["lib/c.ts"], "rest");
+});
