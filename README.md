@@ -331,6 +331,7 @@ Thank you to everyone whose pull request made it in:
 <a href="https://github.com/edward-kim-dev" title="edward-kim-dev"><img src="https://github.com/edward-kim-dev.png?size=96" width="48" height="48" alt="edward-kim-dev"></a>
 <a href="https://github.com/dankicode" title="dankicode"><img src="https://github.com/dankicode.png?size=96" width="48" height="48" alt="dankicode"></a>
 <a href="https://github.com/amShivRai" title="amShivRai"><img src="https://github.com/amShivRai.png?size=96" width="48" height="48" alt="amShivRai"></a>
+<a href="https://github.com/muhammadrauf786" title="muhammadrauf786"><img src="https://github.com/muhammadrauf786.png?size=96" width="48" height="48" alt="muhammadrauf786"></a>
 </p>
 
 - [@vpatel85](https://github.com/vpatel85): [#6](https://github.com/papapitufo/atlas/pull/6) Keep $ patterns in page data as plain text · [#39](https://github.com/papapitufo/atlas/pull/39) Read Groovy files like Java and Kotlin
@@ -354,6 +355,7 @@ Thank you to everyone whose pull request made it in:
 - [@edward-kim-dev](https://github.com/edward-kim-dev): [#58](https://github.com/papapitufo/atlas/pull/58) Swift: arrows by module (SwiftPM targets, Xcode folders), /// summaries, Swift declarations in /flow
 - [@dankicode](https://github.com/dankicode): [#67](https://github.com/papapitufo/atlas/pull/67) flow: Make the side panel resizable · [#68](https://github.com/papapitufo/atlas/pull/68) flow: Wrap long code lines in the side panel
 - [@amShivRai](https://github.com/amShivRai): [#69](https://github.com/papapitufo/atlas/pull/69) Keep edits that look like file headers in the diff card
+- [@muhammadrauf786](https://github.com/muhammadrauf786): [#73](https://github.com/papapitufo/atlas/pull/73) fix(globs): **/ matches whole folders, not the tail of a file name
 <!-- contributors:end -->
 
 Every merged pull request gets its author a place here, updated by the maintainer after merges. Changes also
