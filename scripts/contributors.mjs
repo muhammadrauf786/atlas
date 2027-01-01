@@ -4,8 +4,8 @@
 //
 //   gh pr list --state merged --limit 1000 --json number,title,author,mergedAt | node scripts/contributors.mjs [README.md]
 //
-// Run by .github/workflows/contributors.yml after each merge. The section sits between the two markers below; the
-// rest of the README is never touched.
+// Run by hand after merges, and the result goes in through a pull request (main takes no direct pushes).
+// The section sits between the two markers below; the rest of the README is never touched.
 import fs from "node:fs";
 
 const START = "<!-- contributors:start -->", END = "<!-- contributors:end -->";

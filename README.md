@@ -356,7 +356,7 @@ Thank you to everyone whose pull request made it in:
 - [@amShivRai](https://github.com/amShivRai): [#69](https://github.com/papapitufo/atlas/pull/69) Keep edits that look like file headers in the diff card
 <!-- contributors:end -->
 
-Every merged pull request gets its author a place here, kept up to date by a workflow after each merge. Changes also
+Every merged pull request gets its author a place here, updated by the maintainer after merges. Changes also
 credit their authors in the [changelog](CHANGELOG.md).
 
 ## License
