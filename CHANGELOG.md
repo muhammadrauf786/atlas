@@ -5,6 +5,10 @@ update, so raise it with every release (see "Releasing" in the README).
 
 ## Unreleased
 
+- **Fix:** in a path pattern, `**/` now stands only for whole folders, so `src/**/foo.ts` no longer matches
+  `src/myfoo.ts` and `**/benches/**` no longer matches `mybenches/`. A wrong match could put a file in the wrong
+  group. A trailing `src/**/` still means everything under `src/`. (#73, by muhammadrauf786)
+
 ## 0.9.1 - 2026-12-29
 
 - **/flow:** the side panel can be resized: drag its left edge, or focus it and use ← →; double-click puts it
