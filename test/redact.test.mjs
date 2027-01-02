@@ -21,3 +21,21 @@ test("ordinary strings and environment references are left alone", () => {
   assert.equal(redact(src), src);
   assert.equal(redact.count, 0);
 });
+
+test("text and code with spaces stay readable; a literal Bearer credential doesn't", () => {
+  const redact = makeRedactor();
+  const keep = [
+    'author: "Ada Lovelace and friends",',                    // "author" is not "auth"
+    'const AUTHOR_NAME = "Sam Smith Jones";',
+    'passwordHint: "Kept in the macOS keychain",',            // UI text under a secret-looking name
+    'privateKeyHint: "OpenSSH format, starting with -----",',
+    'headers: { Authorization: `Bearer ${session.token}` },', // code, not a credential
+    'const password = "$(openssl rand -hex 16)";',
+  ];
+  for (const line of keep) assert.equal(redact(line), line);
+  assert.equal(redact.count, 0);
+  assert.equal(redact('headers: { Authorization: "Bearer abcd1234efgh5678" },'), 'headers: { Authorization: "[secret removed]" },');
+  assert.equal(redact('const auth_token = "two words here ok";'), 'const auth_token = "[secret removed]";');
+  assert.equal(redact('const authorization = "abcd1234efgh5678";'), 'const authorization = "[secret removed]";'); // one word: masked as before
+  assert.equal(redact.count, 3);
+});
