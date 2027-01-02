@@ -5,6 +5,8 @@ update, so raise it with every release (see "Releasing" in the README).
 
 ## Unreleased
 
+## 0.9.2 - 2027-01-02
+
 - **Fix:** in a path pattern, `**/` now stands only for whole folders, so `src/**/foo.ts` no longer matches
   `src/myfoo.ts` and `**/benches/**` no longer matches `mybenches/`. A wrong match could put a file in the wrong
   group. A trailing `src/**/` still means everything under `src/`. (#73, by muhammadrauf786)
